@@ -1,39 +1,51 @@
-# 🐉 Ultimate Mortal Kombat 3 — Android Port + Kombat Cheat
+# UltimateMortalKombat3 — Android
 
-[![Platform](https://img.shields.io/badge/Platform-Android%205.0%E2%80%9316-3DDC84.svg?logo=android&logoColor=white)](https://github.com/GUPRON98/UltimateMortalKombat3-Android)
-[![SDK](https://img.shields.io/badge/SDK-min%2021%20%7C%20target%2035-orange.svg)](https://github.com/GUPRON98/UltimateMortalKombat3-Android)
+Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-Port Android dari **Ultimate Mortal Kombat 3** (Samsung GT-S8000 `480x800`) dengan tampilan **Landscape Fullscreen**, **Touchscreen Controls**, dan **Built-in Kombat Cheat (`🐉 KOMBAT CHEAT`)**.
+**[Unduh UltimateMortalKombat3-v1.0.0.apk](../../releases)** · Android 5.0 ke atas
 
----
+Ultimate Mortal Kombat 3 (Electronic Arts) — game fighting Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake. Fitur online/IGP asli mati offline.
 
-## 📸 Screenshots
+## Screenshot
 
-| Splash Screen (Landscape) | Gameplay / Demo |
-| :---: | :---: |
-| ![Splash](screenshots/splash.png) | ![Gameplay](screenshots/gameplay.png) |
+| Judul | Menu |
+|---|---|
+| ![Judul](screenshots/title.png) | ![Menu](screenshots/menu.png) |
 
----
+| Gameplay |
+|---|
+| ![Gameplay](screenshots/gameplay.png) |
 
-## ⚡ Fitur Utama
+## Fitur
 
-- 📱 **Landscape Fullscreen (`800x480`)**: Orientasi `sensorLandscape` yang sesuai dengan framebuffer `480x800` game.
-- 🐉 **Built-in Kombat Cheat (`🐉 KOMBAT CHEAT`)**: Menu cheat terintegrasi di pojok kanan atas layar.
-- 👆 **Full Touchscreen Support**: Kontrol sentuh native langsung di layar.
+- Layar penuh stretch mengikuti HP yang menginstal, tanpa letterbox dan tanpa band hitam.
+- Rotasi otomatis sensor portrait dua arah.
+- Controller sentuh tema Mortal Kombat: D-pad batu, PUNCH/SPEC, OK/BACK.
+- Tombol Back Android berfungsi sebagai pause/resume di pertarungan.
+- Save RMS asli dipertahankan.
+- Tanpa izin internet, bisa dimainkan offline penuh, tanpa login.
 
----
+## Menu Cheat
 
-## 📦 Download APK
+Tekan tombol **★ CHEAT** (bisa digeser) untuk membuka panel cheat berbahasa Indonesia:
 
-Unduh file APK siap pasang:
-- **[UltimateMortalKombat3.apk](UltimateMortalKombat3.apk)** (`minSdkVersion 21`, pure Java/Smali tanpa native `.so`)
+- Mode Dewa P1 ON/OFF
+- HP Penuh P1
+- Kalahkan Musuh Seketika
+- Waktu Tak Terbatas ON/OFF
+- Skor Bonus +100000
+- Finish Extension ON/OFF
+- AI Musuh ON/OFF
+- Ganti Petarung P1 (termasuk Shao Kahn)
+- Ganti Arena
+- Kode Cheat Bawaan ON
+- SEMUA CHEAT
+- Reset Cheat
 
----
+## Instalasi dan cara pakai
 
-## 🛠️ Build dari Source (Termux / Linux)
+1. Unduh **UltimateMortalKombat3-v1.0.0.apk** dari tab Releases repo ini.
+2. Buka APK dan ikuti petunjuk pemasangan Android.
+3. Mainkan langsung, tidak perlu internet dan tidak perlu login.
 
-```bash
-apktool b . -o unaligned.apk
-zipalign -f 4 unaligned.apk UltimateMortalKombat3.apk
-apksigner sign --ks umk3.keystore --ks-key-alias umk3 --ks-pass pass:umk3123456 --key-pass pass:umk3123456 UltimateMortalKombat3.apk
-```
+Ini adalah port komunitas.
